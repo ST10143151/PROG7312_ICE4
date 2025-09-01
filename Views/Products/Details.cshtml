@@ -1,0 +1,13 @@
+@model ProductInventoryManager.Web.Models.Product
+@{
+    ViewData["Title"] = "Product Details";
+}
+<h2>Product Details</h2>
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text"><strong>ProductID:</strong> @Model.ProductID</p>
+        <p class="card-text"><strong>Price:</strong> @Model.Price.ToString("C")</p>
+        <a class="btn btn-secondary" href="@Url.Action("Index")">Back to List</a>
+    </div>
+</div>
